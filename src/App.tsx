@@ -7,6 +7,7 @@ import { StatusBar } from './components/StatusBar';
 import { ToastStack } from './components/ToastStack';
 import { TopBar } from './components/TopBar';
 import { TourDrawer } from './components/TourDrawer';
+import { WelcomeModal } from './components/WelcomeModal';
 import { AgentConsoleView } from './modules/agents/AgentConsoleView';
 import { MarketsView } from './modules/markets/MarketsView';
 import { OrdersView } from './modules/orders/OrdersView';
@@ -60,6 +61,7 @@ const GordiasShell: React.FC = () => {
       <SearchPalette />
       <CashConverterModal />
       <ModuleManagerModal />
+      <WelcomeModal />
       <ToastStack />
     </div>
   );

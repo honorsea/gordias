@@ -3661,6 +3661,106 @@ body.is-resizing.row {
   border-top: 1px solid var(--line);
 }
 
+/* First-visit welcome modal */
+.welcome-backdrop {
+  align-items: center;
+  padding: 20px 16px;
+}
+
+.welcome-modal {
+  max-width: 580px;
+  max-height: 90vh;
+}
+
+.welcome-body {
+  gap: 16px;
+}
+
+.welcome-photo-wrap {
+  width: 100%;
+  border-radius: var(--r-12);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--bg-panel-2);
+}
+
+.welcome-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 320px;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.welcome-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.welcome-title {
+  margin: 0;
+  font-size: var(--fs-18);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text-1);
+}
+
+.welcome-text {
+  margin: 0;
+  font-size: var(--fs-14);
+  line-height: 1.55;
+  color: var(--text-2);
+}
+
+.welcome-text strong {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.welcome-team {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.welcome-foot {
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.welcome-check {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-13);
+  color: var(--text-2);
+  cursor: pointer;
+  user-select: none;
+}
+
+.welcome-check:hover {
+  color: var(--text-1);
+}
+
+.welcome-check-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.welcome-check-input:focus-visible + .menu-check {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 /* Command palette */
 .cmdk-input {
   display: flex;

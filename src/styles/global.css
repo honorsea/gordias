@@ -3668,7 +3668,7 @@ body.is-resizing.row {
 }
 
 .welcome-modal {
-  max-width: 580px;
+  max-width: 700px;
   max-height: 90vh;
 }
 
@@ -3688,7 +3688,7 @@ body.is-resizing.row {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 320px;
+  max-height: 360px;
   object-fit: cover;
   object-position: center 30%;
 }

@@ -3696,15 +3696,7 @@ body.is-resizing.row {
 .welcome-copy {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-}
-
-.welcome-title {
-  margin: 0;
-  font-size: var(--fs-18);
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--text-1);
+  gap: 10px;
 }
 
 .welcome-text {
@@ -3723,7 +3715,20 @@ body.is-resizing.row {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 4px;
+}
+
+.welcome-member {
+  height: 26px;
+  padding: 0 10px;
+  text-decoration: none;
+  transition: border-color var(--t-fast) var(--ease), color var(--t-fast) var(--ease),
+    background var(--t-fast) var(--ease);
+}
+
+.welcome-member:hover {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  color: var(--accent-text);
 }
 
 .welcome-foot {

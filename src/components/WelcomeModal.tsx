@@ -1,15 +1,27 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { Check, X } from 'lucide-react';
+import { ArrowUpRight, Check, X } from 'lucide-react';
 import teamPhoto from '../assets/frankofon-bebekler.png';
 import { GordiasLockup } from './GordiasLogo';
 
 const STORAGE_KEY = 'gordias-welcome-dismissed-v1';
 
 const TEAM_MEMBERS = [
-  'Yaren Karahanoğlu',
-  'Yağmur Havva Arpa',
-  'Ahmet Selim Ünal',
-  'Onur Deniz Özdemir',
+  {
+    name: 'Yaren Karahanoğlu',
+    linkedin: 'https://www.linkedin.com/in/yaren-karahano%C4%9Flu-1462a9286/',
+  },
+  {
+    name: 'Yağmur Havva Arpa',
+    linkedin: 'https://www.linkedin.com/in/ya%C4%9Fmur-havva-arpa-b52758292/',
+  },
+  {
+    name: 'Ahmet Selim Ünal',
+    linkedin: 'https://www.linkedin.com/in/ahmet-selim-%C3%BCnal-3093b025a/',
+  },
+  {
+    name: 'Onur Deniz Özdemir',
+    linkedin: 'https://www.linkedin.com/in/onur-deniz-ozdemir/',
+  },
 ] as const;
 
 function shouldShowWelcome(): boolean {
@@ -52,7 +64,7 @@ export const WelcomeModal: React.FC = () => {
       onClick={dismiss}
       role="dialog"
       aria-modal="true"
-      aria-labelledby="welcome-modal-title"
+      aria-label="Frankofon Bebekler hakkında"
     >
       <div className="modal welcome-modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
@@ -75,19 +87,23 @@ export const WelcomeModal: React.FC = () => {
           </div>
 
           <div className="welcome-copy">
-            <h2 id="welcome-modal-title" className="welcome-title">
-              Frankofon Bebekler
-            </h2>
             <p className="welcome-text">
               Bu uygulama, <strong>All Rounder Case Study Challenge</strong> kapsamında{' '}
-              <strong>Midas Case Study</strong> için <strong>&ldquo;Frankofon Bebekler&rdquo;</strong> takımı
-              tarafından geliştirilmiştir.
+              <strong>Midas</strong> için <strong>&ldquo;Frankofon Bebekler&rdquo;</strong> takımı tarafından
+              geliştirilmiştir.
             </p>
             <div className="welcome-team" aria-label="Takım üyeleri">
-              {TEAM_MEMBERS.map((name) => (
-                <span key={name} className="chip">
-                  {name}
-                </span>
+              {TEAM_MEMBERS.map((member) => (
+                <a
+                  key={member.name}
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="chip welcome-member"
+                >
+                  <span>{member.name}</span>
+                  <ArrowUpRight size={12} aria-hidden="true" />
+                </a>
               ))}
             </div>
           </div>

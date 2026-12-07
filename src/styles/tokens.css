@@ -1,0 +1,180 @@
+/* ==========================================================================
+   GORDIAS — DESIGN TOKENS
+   Derived from the Midas / Atlas production design language:
+   Midas Indigo #4959EA, Atlas dark surfaces (#121319 panels on #08090B),
+   Atlas market colors (#40E58D up / #F76E4F down), Inter (MidasInter) type.
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* Type scale — dense, terminal-grade */
+  --fs-11: 0.6875rem;
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-18: 1.125rem;
+  --fs-20: 1.25rem;
+  --fs-24: 1.5rem;
+  --fs-32: 2rem;
+
+  /* Midas brand ramp (from getmidas.com) */
+  --brand-900: #252B62;
+  --brand-700: #3240C2;
+  --brand-500: #4959EA;
+  --brand-400: #6D7AEE;
+  --brand-300: #90A0FF;
+  --brand-100: #EAE8FF;
+  --brand-50: #EDEEFD;
+
+  /* Module link groups (Atlas: colored square in panel header) */
+  --link-indigo: #5B6BEE;
+  --link-emerald: #2FC4A0;
+  --link-amber: #F2B53A;
+
+  /* Data-viz categorical palette (portfolio slices) */
+  --viz-1: #5B6BEE;
+  --viz-2: #2FC4A0;
+  --viz-3: #F2B53A;
+  --viz-4: #A78BFA;
+  --viz-5: #4CB7E8;
+  --viz-6: #F08A6B;
+  --viz-7: #8A93A6;
+
+  /* Radii */
+  --r-4: 4px;
+  --r-6: 6px;
+  --r-8: 8px;
+  --r-10: 10px;
+  --r-12: 12px;
+  --r-16: 16px;
+  --r-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --t-fast: 120ms;
+  --t-base: 180ms;
+
+  /* Shell metrics */
+  --rail-w: 68px;
+  --topbar-h: 52px;
+  --statusbar-h: 26px;
+  --gap: 6px;
+}
+
+/* -------------------------------------------------------------------------
+   DARK — Atlas obsidian (default)
+   ------------------------------------------------------------------------- */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-app: #08090B;
+  --bg-chrome: #0D0E12;
+  --bg-panel: #121319;
+  --bg-panel-2: #17181F;
+  --bg-panel-3: #1E1F27;
+  --bg-hover: #1A1B22;
+  --bg-input: #0E0F14;
+  --bg-overlay: #16171D;
+
+  --line: #1E1F26;
+  --line-strong: #2A2B34;
+  --line-focus: #6D7AEE;
+
+  --text-1: #F7F8FA;
+  --text-2: #A1A7B2;
+  --text-3: #6C7280;
+  --text-4: #464A55;
+
+  --accent: #6D7AEE;
+  --accent-hover: #808CF2;
+  --accent-press: #5B68E0;
+  --accent-text: #9AA6FF;
+  --accent-soft: rgba(109, 122, 238, 0.14);
+  --accent-line: rgba(109, 122, 238, 0.45);
+  --on-accent: #FFFFFF;
+
+  --up: #40E58D;
+  --up-strong: #40E58D;
+  --up-soft: rgba(64, 229, 141, 0.12);
+  --up-line: rgba(64, 229, 141, 0.4);
+  --on-up: #06140C;
+
+  --down: #F76E4F;
+  --down-strong: #F76E4F;
+  --down-soft: rgba(247, 110, 79, 0.12);
+  --down-line: rgba(247, 110, 79, 0.42);
+  --on-down: #1A0803;
+
+  --warn: #F5B700;
+  --warn-soft: rgba(245, 183, 0, 0.12);
+  --warn-line: rgba(245, 183, 0, 0.42);
+
+  --shadow-pop: 0 16px 40px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-card: none;
+  --scrim: rgba(3, 4, 6, 0.66);
+
+  --chart-bg: #121319;
+  --chart-grid: #191A21;
+  --chart-text: #6C7280;
+}
+
+/* -------------------------------------------------------------------------
+   LIGHT — Midas web daylight (getmidas.com palette)
+   ------------------------------------------------------------------------- */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-app: #EEF1F5;
+  --bg-chrome: #FFFFFF;
+  --bg-panel: #FFFFFF;
+  --bg-panel-2: #F7F8FA;
+  --bg-panel-3: #F0F3F7;
+  --bg-hover: #F4F6F9;
+  --bg-input: #F7F8FA;
+  --bg-overlay: #FFFFFF;
+
+  --line: #E8EBF0;
+  --line-strong: #D8DDE5;
+  --line-focus: #4959EA;
+
+  --text-1: #16171C;
+  --text-2: #697180;
+  --text-3: #A1A7B2;
+  --text-4: #C6CBD3;
+
+  --accent: #4959EA;
+  --accent-hover: #3B4BD8;
+  --accent-press: #3240C2;
+  --accent-text: #4959EA;
+  --accent-soft: #EDEEFD;
+  --accent-line: rgba(73, 89, 234, 0.4);
+  --on-accent: #FFFFFF;
+
+  --up: #12A15B;
+  --up-strong: #18B868;
+  --up-soft: rgba(18, 161, 91, 0.09);
+  --up-line: rgba(18, 161, 91, 0.38);
+  --on-up: #FFFFFF;
+
+  --down: #E2512F;
+  --down-strong: #EE5E3C;
+  --down-soft: rgba(226, 81, 47, 0.08);
+  --down-line: rgba(226, 81, 47, 0.38);
+  --on-down: #FFFFFF;
+
+  --warn: #C98A00;
+  --warn-soft: rgba(245, 183, 0, 0.12);
+  --warn-line: rgba(201, 138, 0, 0.4);
+
+  --shadow-pop: 0 18px 44px rgba(22, 23, 28, 0.14), 0 0 0 1px rgba(22, 23, 28, 0.05);
+  --shadow-card: 0 1px 2px rgba(22, 23, 28, 0.04);
+  --scrim: rgba(22, 23, 28, 0.32);
+
+  --chart-bg: #FFFFFF;
+  --chart-grid: #F1F3F6;
+  --chart-text: #8A91A0;
+}

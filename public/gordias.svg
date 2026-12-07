@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Midas tasarım dilinde geometrik G logosu">
+  
+  <rect width="512" height="512" fill="#4355F0" />
+
+  <g fill="#FFFFFF">
+    
+    <path d="M 297.53 384.44
+             A 148 148 0 1 1 310.55 135.95
+             A 38 38 0 0 1 309.58 198.27
+             L 306.31 200.48
+             A 12 12 0 0 1 290.52 198.39
+             A 88 88 0 1 0 284.14 320.24
+             A 12 12 0 0 1 300.05 319.82
+             L 303.08 322.36
+             A 38 38 0 0 1 297.53 384.44 Z" />
+
+    
+    <path transform="translate(376 336) rotate(-26)" d="M -20 -78
+             L -12 -78
+             A 42 42 0 0 1 30 -36
+             L 30 68
+             A 10 10 0 0 1 20 78
+             L 12 78
+             A 42 42 0 0 1 -30 36
+             L -30 -68
+             A 10 10 0 0 1 -20 -78 Z" />
+
+    
+    <circle cx="264" cy="256" r="30" />
+  </g>
+</svg>

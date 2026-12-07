@@ -68,10 +68,7 @@ export const WelcomeModal: React.FC = () => {
     >
       <div className="modal welcome-modal" onClick={(e) => e.stopPropagation()}>
         <div className="modal-head">
-          <div className="row" style={{ gap: 10 }}>
-            <GordiasLockup size={26} />
-            <span className="chip accent">All Rounder · Midas</span>
-          </div>
+          <GordiasLockup size={26} />
           <button type="button" className="icon-btn sm" onClick={dismiss} aria-label="Kapat">
             <X size={16} />
           </button>
